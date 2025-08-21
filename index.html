@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Mamá - Con Todo Mi Amor, Matias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap');
+        
+        .font-dancing {
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .heart-beat {
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .photo-frame {
+            border: 15px solid #f8d7da;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .photo-frame:hover {
+            transform: rotate(-5deg) scale(1.05);
+            border-color: #f5b7b1;
+        }
+        
+        .memory-card {
+            transition: all 0.3s ease;
+            perspective: 1000px;
+        }
+        
+        .memory-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-pink-50 to-purple-100 min-h-screen font-poppins">
+    <!-- Header con confeti -->
+    <header class="relative overflow-hidden">
+        <div id="confetti-container" class="absolute inset-0 overflow-hidden pointer-events-none"></div>
+        <div class="container mx-auto px-4 py-12 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-pink-600 mb-4 font-dancing">¡Feliz Cumpleaños Mamá!</h1>
+            <p class="text-xl md:text-2xl text-purple-800 mb-6">De tu hijo que te ama más que a nada en este mundo</p>
+            <div class="heart-beat inline-block">
+                <i class="fas fa-heart text-red-500 text-5xl"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de agradecimiento -->
+    <section class="container mx-auto px-4 py-12">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="md:flex">
+                <div class="md:w-1/2 p-8 flex items-center justify-center">
+                    <div class="photo-frame bg-white p-2 rounded-lg">
+                        <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                             alt="Mamá e hijo" class="w-full h-auto rounded">
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-8 bg-gradient-to-b from-pink-100 to-purple-100">
+                    <h2 class="text-3xl font-bold text-purple-900 mb-6 font-dancing">Para la mejor mamá del mundo</h2>
+                    <p class="text-lg text-gray-700 mb-4">Mamá, hoy en tu cumpleaños quiero que sepas lo agradecido que estoy por todo lo que has hecho por mí.</p>
+                    <p class="text-lg text-gray-700 mb-4">Recuerdo todos esos berrinches que hice, las veces que rechacé tu comida con amor preparada, las noches que pasaste despierta cuidándome cuando estaba enfermo...</p>
+                    <p class="text-lg text-gray-700 mb-4">Y a pesar de todo, nunca dejaste de amarme, de apoyarme y de creer en mí. Eres mi heroína, mi ejemplo a seguir y mi mayor bendición.</p>
+                    <p class="text-xl font-semibold text-pink-600 mt-6">Con todo mi amor,<br>Tu hijo Matias Fabiano Tiago Chambi Lima</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de recuerdos -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-purple-900 mb-12 font-dancing">Nuestros Momentos Especiales</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Memoria 1 -->
+            <div class="memory-card bg-white rounded-xl overflow-hidden shadow-md">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1529631176507-4a7f38d235d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                         alt="Mamá e hijo pequeño" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-2">Cuando era pequeño</h3>
+                    <p class="text-gray-600">Recuerdo cómo me cargabas en brazos y me hacías sentir seguro y amado.</p>
+                </div>
+            </div>
+            
+            <!-- Memoria 2 -->
+            <div class="memory-card bg-white rounded-xl overflow-hidden shadow-md">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                         alt="Comida casera" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-2">Tu comida con amor</h3>
+                    <p class="text-gray-600">Aunque a veces la rechazaba, ahora extraño esos platillos llenos de tu amor.</p>
+                </div>
+            </div>
+            
+            <!-- Memoria 3 -->
+            <div class="memory-card bg-white rounded-xl overflow-hidden shadow-md">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                         alt="Aprendiendo lecciones" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-2">Tus enseñanzas</h3>
+                    <p class="text-gray-600">Gracias por cada lección, por cada consejo y por tu paciencia infinita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mensaje especial -->
+    <section class="container mx-auto px-4 py-12">
+        <div class="max-w-3xl mx-auto bg-gradient-to-r from-pink-500 to-purple-600 rounded-2xl p-8 text-white shadow-xl">
+            <div class="floating mb-6">
+                <i class="fas fa-quote-left text-4xl opacity-30"></i>
+            </div>
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center font-dancing">Mamá, eres mi todo</h2>
+            <p class="text-lg md:text-xl mb-6 text-center">No hay palabras suficientes para expresar lo agradecido que estoy por haberte tenido como mi mamá. Cada sacrificio, cada lágrima, cada sonrisa... todo ha valido la pena para convertirme en la persona que soy hoy.</p>
+            <p class="text-lg md:text-xl mb-6 text-center">En tu día especial, quiero que sepas que eres la mujer más fuerte, amorosa y especial que conozco. Espero poder devolverte aunque sea un poco de todo el amor que me has dado.</p>
+            <div class="text-center mt-8">
+                <button id="surpriseBtn" class="bg-white text-pink-600 font-bold py-3 px-8 rounded-full hover:bg-pink-100 transition duration-300 shadow-lg">
+                    Haz clic para un regalo especial
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de fotos -->
+    <section class="container mx-auto px-4 py-12">
+        <h2 class="text-3xl font-bold text-center text-purple-900 mb-12 font-dancing">Eres la Reina de Mi Vida</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1578632767115-23ed9a2527c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                     alt="Mamá sonriendo" class="w-full h-full object-cover">
+            </div>
+            <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1564564244660-5d73c057f2d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                     alt="Mamá cocinando" class="w-full h-full object-cover">
+            </div>
+            <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                     alt="Mamá abrazando" class="w-full h-full object-cover">
+            </div>
+            <div class="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" 
+                     alt="Mamá e hijo" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Video mensaje -->
+    <section class="container mx-auto px-4 py-12">
+        <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-xl overflow-hidden">
+            <div class="md:flex">
+                <div class="md:w-1/2 bg-pink-500 p-8 flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-video text-white text-6xl mb-6"></i>
+                        <h3 class="text-2xl font-bold text-white mb-4 font-dancing">Un mensaje especial para ti</h3>
+                        <p class="text-white">Pronto grabaré un video expresando todo lo que siento por ti, mamá.</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-8 bg-purple-50">
+                    <h3 class="text-2xl font-bold text-purple-900 mb-4 font-dancing">Promesas para el futuro</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-heart text-pink-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Siempre estaré aquí para ti, como tú lo estuviste para mí.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-heart text-pink-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Cuidaré de ti cuando lo necesites, con todo mi amor.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-heart text-pink-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Haré todo lo posible para hacerte feliz y orgullosa.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-heart text-pink-500 mt-1 mr-3"></i>
+                            <span class="text-gray-700">Nunca olvidaré todo lo que has hecho por mí.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-purple-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-6 font-dancing">¡Feliz Cumpleaños Mamá!</h2>
+            <p class="text-xl mb-8">Que este año esté lleno de alegría, salud y bendiciones. Te lo mereces todo.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-white hover:text-pink-300 text-2xl">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="#" class="text-white hover:text-pink-300 text-2xl">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="text-white hover:text-pink-300 text-2xl">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+            <p class="text-pink-300">Con todo mi amor, tu hijo Matias Fabiano Tiago Chambi Lima</p>
+        </div>
+    </footer>
+
+    <!-- Modal de sorpresa -->
+    <div id="surpriseModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-xl p-8 max-w-md mx-4 relative">
+            <button id="closeModal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <div class="text-center">
+                <i class="fas fa-gift text-pink-500 text-5xl mb-6"></i>
+                <h3 class="text-2xl font-bold text-purple-900 mb-4 font-dancing">¡Sorpresa Mamá!</h3>
+                <p class="text-gray-700 mb-6">Además de esta página llena de amor, tengo un regalo especial preparado para ti. ¡Espero que te guste!</p>
+                <p class="text-pink-600 font-semibold">Te amo más que a nada en este mundo.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Confeti
+        function createConfetti() {
+            const colors = ['#f87171', '#60a5fa', '#34d399', '#fbbf24', '#a78bfa', '#f472b6'];
+            const container = document.getElementById('confetti-container');
+            
+            for (let i = 0; i < 100; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'absolute';
+                confetti.style.width = `${Math.random() * 10 + 5}px`;
+                confetti.style.height = `${Math.random() * 10 + 5}px`;
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.left = `${Math.random() * 100}vw`;
+                confetti.style.top = `${Math.random() * 100}vh`;
+                confetti.style.borderRadius = '50%';
+                confetti.style.opacity = Math.random() * 0.7 + 0.3;
+                confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+                
+                const animationDuration = Math.random() * 3 + 2;
+                confetti.style.animation = `falling ${animationDuration}s linear infinite`;
+                
+                // Crear animación de caída
+                const keyframes = `
+                    @keyframes falling {
+                        0% {
+                            transform: translateY(-100vh) rotate(0deg);
+                        }
+                        100% {
+                            transform: translateY(100vh) rotate(360deg);
+                        }
+                    }
+                `;
+                
+                const style = document.createElement('style');
+                style.innerHTML = keyframes;
+                document.head.appendChild(style);
+                
+                container.appendChild(confetti);
+            }
+        }
+        
+        // Modal de sorpresa
+        const surpriseBtn = document.getElementById('surpriseBtn');
+        const surpriseModal = document.getElementById('surpriseModal');
+        const closeModal = document.getElementById('closeModal');
+        
+        surpriseBtn.addEventListener('click', () => {
+            surpriseModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+        
+        closeModal.addEventListener('click', () => {
+            surpriseModal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+        
+        // Inicializar confeti al cargar la página
+        window.addEventListener('DOMContentLoaded', () => {
+            createConfetti();
+            
+            // Efecto de escritura para el título
+            const title = document.querySelector('h1');
+            title.style.opacity = '0';
+            title.style.animation = 'fadeIn 2s forwards 0.5s';
+            
+            const style = document.createElement('style');
+            style.innerHTML = `
+                @keyframes fadeIn {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+<p style="border-radius: 8px; text-align: center; font-size: 12px; color: #fff; margin-top: 16px;position: fixed; left: 8px; bottom: 8px; z-index: 10; background: rgba(0, 0, 0, 0.8); padding: 4px 8px;">Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="DeepSite Logo" style="width: 16px; height: 16px; vertical-align: middle;display:inline-block;margin-right:3px;filter:brightness(0) invert(1);"><a href="https://enzostvs-deepsite.hf.space" style="color: #fff;text-decoration: underline;" target="_blank" >DeepSite</a> - 🧬 <a href="https://enzostvs-deepsite.hf.space?remix=cristofer-primero/feliz-cumplea-os-mam" style="color: #fff;text-decoration: underline;" target="_blank" >Remix</a></p></body>
+</html>
